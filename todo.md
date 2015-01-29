@@ -7,3 +7,24 @@
 1. fix bounding boxes to work on color
 1. only track non-manually fixed frames (color code automatic vs human tracked frames?)
 1. 
+
+## Key bindings
+
+numpad for navigation; 5 saves bookmark, 2 and 8 jump between bookmarks; 0 go to most recent bookmark
+
+ESC - exits the program or cancels the tracker init routine
+CTRL + left mouse - define processing bounding box
+g - starts tracker init
+T - toggle tracking on/off
+SPACE - toggles background learning model
+? - prints on screen tips
+I - prints frame info
+HOME - goto first frame
+END - goto last frame
+P - toggle pause (unless it's a live video feed :D )
++ - increase morphological element size
+- - decrease morphological element size
+[ - previous bookmark
+] - next bookmark
+m - mark bookmark
+b - compute background image on/off
