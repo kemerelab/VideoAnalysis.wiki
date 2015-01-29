@@ -1,5 +1,7 @@
 # Welcome to the VideoAnalysis wiki!
 
+[TODO](todo)
+
 ## A note on file formats
 I was deciding between my own format to export trajectories, etc., versus a more standardized (and perhaps more readable) format such as XML. However, when reading up on the pros and cons of XML, I started to lean more towards YAML. Now, after even more poking around, I stumbled upon whatlooked quite promising: Eet.
 
