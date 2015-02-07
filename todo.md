@@ -1,5 +1,13 @@
 # VideoAnalysis TODO page
 
+1. add tracking markers with 'e'
+1. store markers and rectsize in .vap, together with current bookmarks
+1. more extensive error handling
+1. no_track on fast-nav
+1. read in .traj to see if decimal parts are written correctly
+
+***
+
 1. store background model
 1. store comprehensive state information (including current frame, bbox, etc.) in an .vap (video analysis project) file
 1. toggle color mode
