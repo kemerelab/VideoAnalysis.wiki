@@ -6,6 +6,7 @@
 1. no_track on fast-nav
 1. read in .traj to see if decimal parts are written correctly
 1. fix code from terminating when it reaches the end of the file
+1. create sample video and MATLAB output using snooker data (credits: <https://www.youtube.com/watch?v=H3MLTWLzFcQ>)
 
 ***
 
